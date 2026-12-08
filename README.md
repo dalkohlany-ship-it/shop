@@ -1,2 +1,2 @@
-# shop
-my project
+uor project desc
+team
